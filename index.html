@@ -171,7 +171,7 @@ document.getElementById('copy').addEventListener('click',async e=>{
   catch{e.target.textContent=location.href.split('?')[0];}
 });
 fetch('videos.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
-  SERIES=d.series; V=d.videos.filter(v=>!v.pending).sort((a,b)=>b.order-a.order);
+  SERIES=d.series; V=d.videos.filter(v=>!v.pending).sort((a,b)=>(b.published||'').localeCompare(a.published||''));
   if(d.all_playlist) document.getElementById('allpl').href=d.all_playlist;
   feat(V);
   for(const [k,s] of Object.entries(SERIES)){

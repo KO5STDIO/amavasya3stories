@@ -36,39 +36,6 @@
  },
  "videos": [
   {
-   "id": "lEclCDoqpn0",
-   "title": "తాతయ్య కోరిక ఏంటి?",
-   "hook": "కాకి ముట్టలేదు",
-   "series": null,
-   "part": null,
-   "views": 351,
-   "long": false,
-   "order": 58,
-   "yt_title": "తాతయ్య కోరిక ఏంటి? | కాకి ముట్టలేదు | deyyam kathalu | AMAVASYA 3"
-  },
-  {
-   "id": "6LwTzmlRpLw",
-   "title": "పటం",
-   "hook": "చనిపోయిన అమ్మమ్మ అంతా చూసింది",
-   "series": null,
-   "part": null,
-   "views": 91,
-   "long": false,
-   "order": 57,
-   "yt_title": "పటం 🪔 | చనిపోయిన అమ్మమ్మ అంతా చూసింది | Telugu Horror | AMAVASYA 3"
-  },
-  {
-   "id": "rpVCE-735ZU",
-   "title": "దిష్టి బొమ్మ",
-   "hook": "The Scarecrow",
-   "series": null,
-   "part": null,
-   "views": 450,
-   "long": false,
-   "order": 56,
-   "yt_title": "దిష్టి బొమ్మ 🌾| The Scarecrow | Telugu Horror Story | AMAVASYA 3"
-  },
-  {
    "id": "4J83i-NwQTo",
    "title": "శుభలేఖ",
    "hook": "తాళం వేసిన ఇంటికి శుభలేఖ ఇచ్చాడు…",
@@ -76,9 +43,9 @@
    "part": null,
    "views": 0,
    "long": false,
-   "order": 55,
    "poster": "posters/4J83i-NwQTo.jpg",
-   "pending": true
+   "pending": true,
+   "published": "2026-12-01T01:00:00Z"
   },
   {
    "id": "o9t_Bpn_tM4",
@@ -88,8 +55,8 @@
    "part": 5,
    "views": 17,
    "long": false,
-   "order": 54,
-   "poster": "posters/o9t_Bpn_tM4.jpg"
+   "poster": "posters/o9t_Bpn_tM4.jpg",
+   "published": "2026-11-29T01:00:00Z"
   },
   {
    "id": "XuTaaKuHhBc",
@@ -99,7 +66,7 @@
    "part": null,
    "views": 297,
    "long": true,
-   "order": 53
+   "published": "2026-11-27T01:00:00Z"
   },
   {
    "id": "Ns-YcUTFK4w",
@@ -109,7 +76,7 @@
    "part": 2,
    "views": 84,
    "long": false,
-   "order": 52
+   "published": "2026-11-24T01:00:00Z"
   },
   {
    "id": "hJaD21sNQX8",
@@ -119,7 +86,7 @@
    "part": 4,
    "views": 807,
    "long": false,
-   "order": 51
+   "published": "2026-11-22T01:00:00Z"
   },
   {
    "id": "zqlQpwH3UN0",
@@ -129,7 +96,7 @@
    "part": null,
    "views": 30,
    "long": false,
-   "order": 50
+   "published": "2026-11-20T01:00:00Z"
   },
   {
    "id": "7YNOSs9tZuk",
@@ -139,7 +106,7 @@
    "part": 1,
    "views": 100,
    "long": false,
-   "order": 49
+   "published": "2026-11-17T01:00:00Z"
   },
   {
    "id": "28BxeQ_2yJc",
@@ -149,7 +116,7 @@
    "part": 3,
    "views": 1426,
    "long": false,
-   "order": 48
+   "published": "2026-11-15T12:00:00Z"
   },
   {
    "id": "-SiYZTTaAmU",
@@ -159,7 +126,18 @@
    "part": 4,
    "views": 1004,
    "long": false,
-   "order": 47
+   "published": "2026-11-13T01:30:00Z"
+  },
+  {
+   "id": "lEclCDoqpn0",
+   "title": "తాతయ్య కోరిక ఏంటి?",
+   "hook": "కాకి ముట్టలేదు",
+   "series": null,
+   "part": null,
+   "views": 351,
+   "long": false,
+   "yt_title": "తాతయ్య కోరిక ఏంటి? | కాకి ముట్టలేదు | deyyam kathalu | AMAVASYA 3",
+   "published": "2026-11-10T01:30:00Z"
   },
   {
    "id": "3HeEotKC1DI",
@@ -169,7 +147,7 @@
    "part": 2,
    "views": 166,
    "long": false,
-   "order": 46
+   "published": "2026-11-08T01:30:00Z"
   },
   {
    "id": "n2tAsZZ0S1I",
@@ -179,7 +157,7 @@
    "part": null,
    "views": 75,
    "long": false,
-   "order": 45
+   "published": "2026-11-06T01:00:00Z"
   },
   {
    "id": "ehCQgWTSgR8",
@@ -189,7 +167,7 @@
    "part": 3,
    "views": 89,
    "long": false,
-   "order": 44
+   "published": "2026-11-03T01:30:00Z"
   },
   {
    "id": "wURirB1up4U",
@@ -199,7 +177,29 @@
    "part": 1,
    "views": 384,
    "long": false,
-   "order": 43
+   "published": "2026-11-01T01:30:00Z"
+  },
+  {
+   "id": "6LwTzmlRpLw",
+   "title": "పటం",
+   "hook": "చనిపోయిన అమ్మమ్మ అంతా చూసింది",
+   "series": null,
+   "part": null,
+   "views": 91,
+   "long": false,
+   "yt_title": "పటం 🪔 | చనిపోయిన అమ్మమ్మ అంతా చూసింది | Telugu Horror | AMAVASYA 3",
+   "published": "2026-10-30T01:30:00Z"
+  },
+  {
+   "id": "rpVCE-735ZU",
+   "title": "దిష్టి బొమ్మ",
+   "hook": "The Scarecrow",
+   "series": null,
+   "part": null,
+   "views": 450,
+   "long": false,
+   "yt_title": "దిష్టి బొమ్మ 🌾| The Scarecrow | Telugu Horror Story | AMAVASYA 3",
+   "published": "2026-10-27T01:00:00Z"
   },
   {
    "id": "tq3asRDQHJs",
@@ -209,7 +209,7 @@
    "part": null,
    "views": 76,
    "long": false,
-   "order": 42
+   "published": "2026-10-23T01:30:00Z"
   },
   {
    "id": "XSLz5w8JbKc",
@@ -219,7 +219,7 @@
    "part": 2,
    "views": 2656,
    "long": false,
-   "order": 41
+   "published": "2026-10-20T01:30:00Z"
   },
   {
    "id": "eYxBEKzhLQo",
@@ -229,7 +229,7 @@
    "part": null,
    "views": 339,
    "long": false,
-   "order": 40
+   "published": "2026-10-18T01:30:00Z"
   },
   {
    "id": "jhw7GjGew6Y",
@@ -239,7 +239,7 @@
    "part": 4,
    "views": 744,
    "long": false,
-   "order": 39
+   "published": "2026-10-16T00:30:00Z"
   },
   {
    "id": "Wq0ErLW2adI",
@@ -249,7 +249,7 @@
    "part": 1,
    "views": 5986,
    "long": false,
-   "order": 38
+   "published": "2026-10-13T00:30:00Z"
   },
   {
    "id": "0TlyyLw_yNw",
@@ -259,7 +259,7 @@
    "part": null,
    "views": 61,
    "long": false,
-   "order": 37
+   "published": "2026-10-11T00:30:00Z"
   },
   {
    "id": "iQFdOCBlUDg",
@@ -269,7 +269,7 @@
    "part": null,
    "views": 71,
    "long": false,
-   "order": 36
+   "published": "2026-10-09T00:30:00Z"
   },
   {
    "id": "SGh-SOb8WUg",
@@ -279,7 +279,7 @@
    "part": null,
    "views": 44,
    "long": false,
-   "order": 35
+   "published": "2026-10-06T13:30:00Z"
   },
   {
    "id": "8RGwxoRGSzU",
@@ -289,7 +289,7 @@
    "part": 5,
    "views": 89,
    "long": false,
-   "order": 34
+   "published": "2026-10-04T12:30:00Z"
   },
   {
    "id": "Nk7RL7Iy0c8",
@@ -299,7 +299,7 @@
    "part": 3,
    "views": 62,
    "long": false,
-   "order": 33
+   "published": "2026-10-02T12:30:00Z"
   },
   {
    "id": "3GYkXv4VKUk",
@@ -309,7 +309,7 @@
    "part": 4,
    "views": 40,
    "long": false,
-   "order": 32
+   "published": "2026-09-29T12:30:00Z"
   },
   {
    "id": "4EoFFG30y2E",
@@ -319,7 +319,7 @@
    "part": 4,
    "views": 49,
    "long": false,
-   "order": 31
+   "published": "2026-09-27T12:30:00Z"
   },
   {
    "id": "-54lv52rM6g",
@@ -329,7 +329,7 @@
    "part": 2,
    "views": 383,
    "long": false,
-   "order": 30
+   "published": "2026-09-25T13:00:00Z"
   },
   {
    "id": "iJSZ9PsciNY",
@@ -339,7 +339,7 @@
    "part": null,
    "views": 31,
    "long": false,
-   "order": 29
+   "published": "2026-09-22T13:30:00Z"
   },
   {
    "id": "CkUCXj2wslg",
@@ -349,7 +349,7 @@
    "part": 3,
    "views": 3869,
    "long": false,
-   "order": 28
+   "published": "2026-09-20T13:30:00Z"
   },
   {
    "id": "nxMuUzddPBM",
@@ -359,7 +359,7 @@
    "part": 1,
    "views": 229,
    "long": false,
-   "order": 27
+   "published": "2026-09-18T14:00:00Z"
   },
   {
    "id": "_KzGv1sTqeE",
@@ -369,7 +369,7 @@
    "part": null,
    "views": 83,
    "long": false,
-   "order": 26
+   "published": "2026-09-15T14:00:00Z"
   },
   {
    "id": "MsF-6bTcpnk",
@@ -379,7 +379,7 @@
    "part": 2,
    "views": 3028,
    "long": false,
-   "order": 25
+   "published": "2026-09-13T14:00:00Z"
   },
   {
    "id": "wMRh9q_NSGQ",
@@ -389,7 +389,7 @@
    "part": null,
    "views": 248,
    "long": false,
-   "order": 24
+   "published": "2026-09-11T14:00:00Z"
   },
   {
    "id": "T_CvrnD4_rc",
@@ -399,7 +399,7 @@
    "part": 2,
    "views": 301,
    "long": false,
-   "order": 23
+   "published": "2026-09-08T14:00:00Z"
   },
   {
    "id": "395utw8Ts0M",
@@ -409,7 +409,7 @@
    "part": null,
    "views": 147,
    "long": false,
-   "order": 22
+   "published": "2026-09-06T14:00:00Z"
   },
   {
    "id": "GTxMFN5Zm5E",
@@ -419,7 +419,7 @@
    "part": null,
    "views": 133,
    "long": false,
-   "order": 21
+   "published": "2026-09-04T14:00:00Z"
   },
   {
    "id": "3N087Cciqu0",
@@ -429,7 +429,7 @@
    "part": null,
    "views": 87,
    "long": false,
-   "order": 20
+   "published": "2026-09-01T15:04:00Z"
   },
   {
    "id": "npttD47imCA",
@@ -439,7 +439,7 @@
    "part": 1,
    "views": 464,
    "long": false,
-   "order": 19
+   "published": "2026-08-30T14:00:00Z"
   },
   {
    "id": "ZC4WoDyG_jk",
@@ -449,7 +449,7 @@
    "part": null,
    "views": 320,
    "long": false,
-   "order": 18
+   "published": "2026-08-28T14:05:00Z"
   },
   {
    "id": "IKzwqKqJ49I",
@@ -459,7 +459,7 @@
    "part": 3,
    "views": 130,
    "long": false,
-   "order": 17
+   "published": "2026-08-25T14:00:00Z"
   },
   {
    "id": "CSElpVv3aq4",
@@ -469,7 +469,7 @@
    "part": null,
    "views": 238,
    "long": false,
-   "order": 16
+   "published": "2026-08-23T14:00:00Z"
   },
   {
    "id": "VZTJisqVlvU",
@@ -479,7 +479,7 @@
    "part": null,
    "views": 1651,
    "long": false,
-   "order": 15
+   "published": "2026-08-21T14:30:00Z"
   },
   {
    "id": "wOgYeon00jQ",
@@ -489,7 +489,7 @@
    "part": null,
    "views": 356,
    "long": false,
-   "order": 14
+   "published": "2026-08-18T14:30:00Z"
   },
   {
    "id": "rtvBkVlbMi4",
@@ -499,7 +499,7 @@
    "part": null,
    "views": 1683,
    "long": false,
-   "order": 13
+   "published": "2026-08-16T02:00:00Z"
   },
   {
    "id": "lrVAYbq5jzk",
@@ -509,7 +509,7 @@
    "part": 2,
    "views": 411,
    "long": false,
-   "order": 12
+   "published": "2026-08-14T14:00:00Z"
   },
   {
    "id": "7NdxfdLQiRQ",
@@ -519,7 +519,7 @@
    "part": null,
    "views": 3653,
    "long": false,
-   "order": 11
+   "published": "2026-08-11T14:00:00Z"
   },
   {
    "id": "FW8kTYvnhiY",
@@ -529,7 +529,7 @@
    "part": 1,
    "views": 3878,
    "long": false,
-   "order": 10
+   "published": "2026-08-09T14:00:00Z"
   },
   {
    "id": "cYuPpEcgDoE",
@@ -539,7 +539,7 @@
    "part": null,
    "views": 2079,
    "long": false,
-   "order": 9
+   "published": "2026-08-07T14:00:00Z"
   },
   {
    "id": "slzhX_tn4NA",
@@ -549,7 +549,7 @@
    "part": null,
    "views": 55,
    "long": false,
-   "order": 8
+   "published": "2026-08-04T14:00:00Z"
   },
   {
    "id": "WHPeZcflmpw",
@@ -559,7 +559,7 @@
    "part": 1,
    "views": 1067,
    "long": false,
-   "order": 7
+   "published": "2026-08-02T02:30:00Z"
   },
   {
    "id": "q5jGYLS_puU",
@@ -569,7 +569,7 @@
    "part": null,
    "views": 205,
    "long": false,
-   "order": 6
+   "published": "2026-07-31T14:00:00Z"
   },
   {
    "id": "VMkRZPjTWos",
@@ -579,7 +579,7 @@
    "part": null,
    "views": 655,
    "long": false,
-   "order": 5
+   "published": "2026-07-28T14:00:00Z"
   },
   {
    "id": "rSvQ3umE5xc",
@@ -589,7 +589,7 @@
    "part": null,
    "views": 108,
    "long": false,
-   "order": 4
+   "published": "2026-07-26T14:00:00Z"
   },
   {
    "id": "kihnaxivY58",
@@ -599,7 +599,7 @@
    "part": null,
    "views": 224,
    "long": false,
-   "order": 3
+   "published": "2026-07-24T13:30:00Z"
   },
   {
    "id": "MXXuLTalNJg",
@@ -609,7 +609,7 @@
    "part": null,
    "views": 459,
    "long": false,
-   "order": 2
+   "published": "2026-07-21T13:30:00Z"
   },
   {
    "id": "9SKQMhABVRc",
@@ -619,7 +619,7 @@
    "part": null,
    "views": 83,
    "long": false,
-   "order": 1
+   "published": "2026-07-19T14:30:00Z"
   }
  ]
 }

@@ -1,11 +1,11 @@
 """Hourly robot: reads the channel's public YouTube feed and updates videos.json.
-- New public videos are added at the top (they become the featured story).
+- New public videos are added with their upload date; the newest becomes the featured story.
 - Videos marked "pending" (scheduled) appear only once they are public.
 - Runs every 15 minutes; view counts are refreshed once an hour for the latest 15 videos.
 You can edit videos.json by hand: change "title", "hook", "series", "part", or add "poster".
 """
 import json, re, urllib.request, xml.etree.ElementTree as ET, datetime
-VIEWS_RUN = datetime.datetime.utcnow().minute < 15  # refresh view counts once an hour only
+VIEWS_RUN = datetime.datetime.now(datetime.timezone.utc).minute < 15  # refresh view counts once an hour only
 
 PATH = "videos.json"
 data = json.load(open(PATH, encoding="utf-8"))
@@ -53,28 +53,27 @@ def guess(title):
     return cut(short, 40), cut(hook, 70), series, part
 
 by_id = {v["id"]: v for v in data["videos"]}
-top = max(v.get("order", 0) for v in data["videos"])
 changed = False
-for e in reversed(root.findall("a:entry", ns)):  # oldest first, so newest ends on top
+for e in reversed(root.findall("a:entry", ns)):
     vid = e.find("yt:videoId", ns).text
     title = e.find("a:title", ns).text or ""
     stats = e.find("m:group/m:community/m:statistics", ns)
     views = int(stats.get("views")) if stats is not None else 0
+    published = (e.find("a:published", ns).text or "")[:19] + "Z"
     if vid in by_id:
         v = by_id[vid]
         if v.get("pending"):
-            v.pop("pending"); top += 1; v["order"] = top; changed = True
+            v.pop("pending"); v["published"] = published; changed = True
         if VIEWS_RUN and views and v.get("views") != views:
             v["views"] = views; changed = True
     else:
         short, hook, series, part = guess(title)
-        top += 1
         v = {"id": vid, "title": short, "hook": hook, "series": series, "part": part,
-             "views": views, "long": False, "order": top, "yt_title": title}
+             "views": views, "long": False, "published": published, "yt_title": title}
         data["videos"].append(v); by_id[vid] = v; changed = True
         print("added", vid, short)
 
 if changed:
-    data["videos"].sort(key=lambda v: -v.get("order", 0))
+    data["videos"].sort(key=lambda v: v.get("published", ""), reverse=True)
     json.dump(data, open(PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("changed" if changed else "no change")
