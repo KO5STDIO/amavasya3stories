@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="te"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>అమావాస్య 3 కథలు</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="అమావాస్య 3 · తెలుగు హారర్ కథలు. అన్ని కథలు, సిరీస్‌లు ఒకే చోట.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Telugu:wght@500;700;800&family=Mandali&display=swap">
+<style>
+/* Layout: one dark column like a night street; poster cards in rows; the new-moon disk is the only ornament */
+:root{
+  --night:#0b0807; --soot:#161010; --ember:#211715; --bone:#efe5d4; --ash:#a59886;
+  --kumkum:#cf3a2f; --pasupu:#e3ab3c; --line:#2e2220;
+  --display:"Anek Telugu","Noto Sans Telugu","Nirmala UI",system-ui,sans-serif;
+  --body:"Mandali","Noto Sans Telugu","Nirmala UI",system-ui,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--night);color:var(--bone);font-family:var(--body);font-size:16px;line-height:1.55;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:44px;padding-block:28px 60px}
+/* hero */
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding-top:12px}
+.moon{width:92px;height:92px;border-radius:50%;background:radial-gradient(circle at 38% 36%,#1b1412 0 55%,#0b0807 72%);
+  box-shadow:0 0 0 1px #3a2b27,0 0 38px 4px rgba(207,58,47,.28),inset -6px -4px 14px rgba(239,229,212,.07)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(2.6rem,9vw,3.6rem);line-height:1.05;margin:4px 0 0;letter-spacing:.5px}
+h1 b{color:var(--kumkum)}
+.tag{color:var(--ash);margin:0;max-width:34ch}
+.cta{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:6px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;text-decoration:none;font-family:var(--display);font-weight:700;font-size:1rem;border:1px solid var(--line);background:var(--soot)}
+.btn.red{background:var(--kumkum);border-color:var(--kumkum);color:#fff}
+.btn:focus-visible,.chip:focus-visible,.card:focus-visible,input:focus-visible{outline:2px solid var(--pasupu);outline-offset:2px}
+.btn svg{width:18px;height:18px;fill:currentColor}
+/* section heads */
+.sh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+h2{font-family:var(--display);font-weight:800;font-size:1.6rem;margin:0;line-height:1.2}
+.sub{color:var(--ash);font-size:.92rem}
+.more{color:var(--pasupu);font-family:var(--display);font-weight:700;text-decoration:none;font-size:.95rem}
+/* featured */
+.feat{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:22px;align-items:center;background:var(--soot);border:1px solid var(--line);border-radius:18px;padding:16px}
+.feat img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;display:block}
+.feat .txt{display:flex;flex-direction:column;gap:10px;min-width:0}
+.eyebrow{font-family:var(--display);font-weight:700;font-size:.82rem;letter-spacing:.12em;color:var(--pasupu);text-transform:uppercase}
+.feat h3{font-family:var(--display);font-weight:800;font-size:clamp(2rem,6vw,2.8rem);margin:0;line-height:1.1}
+.feat p{margin:0;color:var(--ash);font-size:1.05rem}
+.next{display:flex;gap:14px;align-items:center;border-top:1px solid var(--line);padding-top:14px;margin-top:6px}
+.next img{width:64px;aspect-ratio:9/16;border-radius:8px;object-fit:cover;filter:saturate(.8)}
+.next b{font-family:var(--display);font-size:1.15rem}
+.next span{color:var(--ash);font-size:.9rem;display:block}
+@media (max-width:640px){.feat{grid-template-columns:1fr}.feat img{max-width:320px;margin:0 auto}}
+/* toolbar */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--night);padding-block:10px;display:flex;flex-direction:column;gap:10px;border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--night)}
+#q{width:100%;padding:12px 16px;border-radius:12px;border:1px solid var(--line);background:var(--soot);color:var(--bone);font:inherit}
+#q::placeholder{color:var(--ash)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--bone);font-family:var(--display);font-weight:700;font-size:.92rem;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--bone);color:var(--night);border-color:var(--bone)}
+/* series rows */
+.series{display:flex;flex-direction:column;gap:34px}
+.row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,180px);gap:12px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.row .card{scroll-snap-align:start}
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px 12px}
+/* card */
+.card{display:flex;flex-direction:column;gap:8px;text-decoration:none;min-width:0}
+.thumb{position:relative;aspect-ratio:3/4;border-radius:12px;overflow:hidden;background:linear-gradient(160deg,var(--ember),var(--soot) 60%);border:1px solid var(--line)}
+.thumb .glyph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:800;font-size:4.4rem;color:rgba(239,229,212,.12)}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.thumb::after{content:"";position:absolute;inset:auto 0 0;height:45%;background:linear-gradient(transparent,rgba(11,8,7,.85))}
+.badge{position:absolute;z-index:1;left:8px;top:8px;background:var(--kumkum);color:#fff;font-family:var(--display);font-weight:700;font-size:.75rem;padding:3px 9px;border-radius:999px}
+.badge.gold{background:var(--pasupu);color:#1a1206}
+.play{position:absolute;z-index:1;right:8px;bottom:8px;width:34px;height:34px;border-radius:50%;background:rgba(11,8,7,.7);display:flex;align-items:center;justify-content:center}
+.play svg{width:14px;height:14px;fill:var(--bone);margin-left:2px}
+.card:hover .thumb img{transform:scale(1.04)}
+.ct{font-family:var(--display);font-weight:700;font-size:1.05rem;line-height:1.25}
+.ch{color:var(--ash);font-size:.86rem;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.empty{color:var(--ash);padding:20px 0}
+footer{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;color:var(--ash);font-size:.9rem;border-top:1px solid var(--line);padding-top:28px}
+.copy{cursor:pointer}
+@media (prefers-reduced-motion:reduce){.thumb img{transition:none}}
+</style>
+
+</head><body>
+<div class="wrap">
+  <header class="hero">
+    <div class="moon" aria-hidden="true"></div>
+    <h1>అమావాస్య <b>3</b></h1>
+    <p class="tag">తెలుగు హారర్ కథలు. చీకటి పడ్డాక మాత్రమే చూడండి.</p>
+    <div class="cta">
+      <a class="btn red" href="https://www.youtube.com/@Amavasya3?sub_confirmation=1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .6 12a31 31 0 0 0 .4 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-4.8 31 31 0 0 0-.4-4.8zM9.8 15.1V8.9L15.6 12z"/></svg>YouTube Subscribe</a>
+      <a class="btn" href="https://www.instagram.com/amavasya3stories/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </header>
+
+  <section aria-labelledby="newh">
+    <div class="sh"><h2 id="newh">కొత్త కథ</h2></div>
+    <div class="feat" id="feat"></div>
+  </section>
+
+  <div class="bar">
+    <label for="q" class="sub" style="position:absolute;left:-9999px">కథ వెతకండి</label>
+    <input id="q" type="search" placeholder="కథ వెతకండి… (ఉదా: దీపం, సిస్టర్)" autocomplete="off">
+    <div class="chips" role="group" aria-label="చూపించు">
+      <button class="chip" data-f="all" aria-pressed="true">అన్నీ</button>
+      <button class="chip" data-f="series" aria-pressed="false">సిరీస్‌లు</button>
+      <button class="chip" data-f="top" aria-pressed="false">ఎక్కువ మంది చూసినవి</button>
+    </div>
+  </div>
+
+  <section id="seriesSec" class="series" aria-label="సిరీస్‌లు"></section>
+
+  <section id="allSec" aria-labelledby="allh">
+    <div class="sh"><h2 id="allh">అన్ని కథలు</h2><a class="more" id="allpl" href="https://www.youtube.com/playlist?list=PLMFEMRjp6QdY" target="_blank" rel="noopener">YouTube Playlist →</a></div>
+    <div id="grid" class="grid"></div>
+    <p id="empty" class="empty" hidden>ఆ పేరుతో కథ దొరకలేదు.</p>
+  </section>
+
+  <footer>
+    <div class="moon" style="width:40px;height:40px" aria-hidden="true"></div>
+    <div>అమావాస్య 3 · ప్రతి కథ ఒక చీకటి రాత్రి</div>
+    <button class="btn copy" id="copy" type="button">ఈ పేజీ లింక్ కాపీ చేయండి</button>
+  </footer>
+</div>
+
+<script>
+const g1=t=>{try{return [...new Intl.Segmenter('te',{granularity:'grapheme'}).segment(t)][0].segment}catch(e){return t.charAt(0)}};
+const playSvg='<svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg>';
+let SERIES={},V=[];
+const url=v=>v.long?"https://www.youtube.com/watch?v="+v.id:"https://www.youtube.com/shorts/"+v.id;
+const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function card(v,opts={}){
+  const a=document.createElement('a');a.className='card';a.href=url(v);a.target='_blank';a.rel='noopener';
+  const s=SERIES[v.series];
+  const badge=opts.part&&v.part?`<span class="badge">Part ${v.part}</span>`:(opts.rank?`<span class="badge gold">#${opts.rank}</span>`:(v.long?'<span class="badge gold">Full</span>':''));
+  a.innerHTML=`<div class="thumb"><span class="glyph">${esc(g1(v.title))}</span><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg">${badge}<span class="play">${playSvg}</span></div><div class="ct"></div><div class="ch"></div>`;
+  a.querySelector('.ct').textContent=v.title;
+  a.querySelector('.ch').textContent=(s&&!opts.part?s.n+(v.part?" "+v.part:"")+" · ":"")+(v.hook||"");
+  a.querySelector('img').addEventListener('error',e=>e.target.remove());
+  return a;
+}
+function feat(list){
+  const [f,p]=list; const box=document.getElementById('feat'); if(!f){box.hidden=true;return}
+  const s=SERIES[f.series];
+  const img=v=>v.poster||`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`;
+  box.innerHTML=`<a href="${url(f)}" target="_blank" rel="noopener"><img src="${esc(img(f))}" alt=""></a>
+  <div class="txt"><span class="eyebrow">కొత్త కథ${s?" · "+esc(s.n)+(f.part?" Part "+f.part:""):""}</span><h3></h3><p></p>
+  <div class="cta" style="justify-content:flex-start"><a class="btn red" href="${url(f)}" target="_blank" rel="noopener">▶ పూర్తి కథ చూడండి</a></div>
+  ${p?`<a class="next" href="${url(p)}" target="_blank" rel="noopener" style="text-decoration:none"><img src="${esc(img(p))}" alt=""><div><span>ఇంతకు ముందు</span><b></b><span class="ph"></span></div></a>`:""}</div>`;
+  box.querySelector('h3').textContent=f.title; box.querySelector('p').textContent=f.hook||"";
+  if(p){box.querySelector('.next b').textContent=p.title;box.querySelector('.ph').textContent=p.hook||"";}
+}
+const seriesSec=document.getElementById('seriesSec'),grid=document.getElementById('grid'),q=document.getElementById('q');
+let mode='all';
+function render(){
+  const t=q.value.trim().toLowerCase();
+  let list=V.filter(v=>!t||(v.title+" "+v.hook+" "+(SERIES[v.series]?.n||"")).toLowerCase().includes(t));
+  if(mode==='top') list=[...list].sort((a,b)=>b.views-a.views).slice(0,12);
+  grid.replaceChildren(...list.map((v,i)=>card(v,mode==='top'?{rank:i+1}:{})));
+  document.getElementById('empty').hidden=list.length>0;
+  seriesSec.hidden=!(mode==='series'||(mode==='all'&&!t));
+  document.getElementById('allSec').hidden=mode==='series';
+  document.getElementById('allh').textContent=mode==='top'?'ఎక్కువ మంది చూసిన కథలు':(t?'వెతికిన కథలు':'అన్ని కథలు');
+}
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{
+  mode=c.dataset.f;document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===c));render();
+}));
+q.addEventListener('input',render);
+document.getElementById('copy').addEventListener('click',async e=>{
+  try{await navigator.clipboard.writeText(location.href.split('?')[0]);e.target.textContent='కాపీ అయింది ✓';}
+  catch{e.target.textContent=location.href.split('?')[0];}
+});
+fetch('videos.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+  SERIES=d.series; V=d.videos.filter(v=>!v.pending).sort((a,b)=>b.order-a.order);
+  if(d.all_playlist) document.getElementById('allpl').href=d.all_playlist;
+  feat(V);
+  for(const [k,s] of Object.entries(SERIES)){
+    const eps=V.filter(v=>v.series===k).sort((a,b)=>(a.part||99)-(b.part||99));
+    if(!eps.length) continue;
+    const box=document.createElement('div');
+    box.innerHTML=`<div class="sh"><div><h2></h2><div class="sub"></div></div>${s.pl?`<a class="more" target="_blank" rel="noopener" href="${esc(s.pl)}">Playlist →</a>`:''}</div><div class="row"></div>`;
+    box.querySelector('h2').textContent=s.n;
+    box.querySelector('.sub').textContent=s.s+" · "+eps.length+" parts · Part 1 నుంచి చూడండి";
+    eps.forEach(v=>box.querySelector('.row').appendChild(card(v,{part:1})));
+    seriesSec.appendChild(box);
+  }
+  render();
+}).catch(()=>{document.getElementById('empty').hidden=false;document.getElementById('empty').textContent='కథలు లోడ్ కాలేదు. పేజీ రీఫ్రెష్ చేయండి.';});
+</script>
+</body></html>

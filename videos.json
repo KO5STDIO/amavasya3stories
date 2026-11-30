@@ -1,0 +1,592 @@
+{
+ "channel_id": "UC71S1D7iVEN4r1_7TwrwESQ",
+ "channel": "https://www.youtube.com/@Amavasya3",
+ "instagram": "https://www.instagram.com/amavasya3stories/",
+ "all_playlist": "https://www.youtube.com/playlist?list=PLMFEMRjp6QdY",
+ "series": {
+  "pc": {
+   "n": "మరి... వచ్చింది ఎవరు?",
+   "s": "పెళ్ళిచూపులు సిరీస్",
+   "pl": "https://www.youtube.com/playlist?list=PLBlO0sSMeob8"
+  },
+  "dp": {
+   "n": "దీపం",
+   "s": "దిష్టి నిమ్మకాయ శాపం"
+  },
+  "ep": {
+   "n": "ఎవరో పిలుస్తున్నారు",
+   "s": "పిలిస్తే పలకకండి"
+  },
+  "si": {
+   "n": "సిస్టర్",
+   "s": "వార్డ్ 7 · రాత్రి 3 గంటలు"
+  },
+  "sh": {
+   "n": "శూన్యం",
+   "s": "బయటకు దారి లేదు"
+  },
+  "td": {
+   "n": "తిరిగొచ్చిన దీపం",
+   "s": "కార్తీక మాసం"
+  },
+  "kd": {
+   "n": "కండక్టర్",
+   "s": "ఆ బస్సు ఎక్కకు"
+  }
+ },
+ "videos": [
+  {
+   "id": "4J83i-NwQTo",
+   "title": "శుభలేఖ",
+   "hook": "తాళం వేసిన ఇంటికి శుభలేఖ ఇచ్చాడు…",
+   "series": null,
+   "part": null,
+   "views": 0,
+   "long": false,
+   "order": 55,
+   "poster": "posters/4J83i-NwQTo.jpg",
+   "pending": true
+  },
+  {
+   "id": "o9t_Bpn_tM4",
+   "title": "నల్లలంక",
+   "hook": "తాళి కట్టిన తర్వాత ఏం జరిగింది?",
+   "series": "pc",
+   "part": 5,
+   "views": 17,
+   "long": false,
+   "order": 54,
+   "poster": "posters/o9t_Bpn_tM4.jpg"
+  },
+  {
+   "id": "XuTaaKuHhBc",
+   "title": "జడ",
+   "hook": "రోజూ రాత్రి జడ పొడుగవుతోంది",
+   "series": null,
+   "part": null,
+   "views": 297,
+   "long": true,
+   "order": 53
+  },
+  {
+   "id": "Ns-YcUTFK4w",
+   "title": "సరోజకి ఏమైంది?",
+   "hook": "కార్తీక దీపం తిరిగొచ్చింది",
+   "series": "td",
+   "part": 2,
+   "views": 84,
+   "long": false,
+   "order": 52
+  },
+  {
+   "id": "hJaD21sNQX8",
+   "title": "ఆషాఢం అయిపోయింది",
+   "hook": "వాళ్ళు మళ్ళీ వచ్చారు",
+   "series": "pc",
+   "part": 4,
+   "views": 807,
+   "long": false,
+   "order": 51
+  },
+  {
+   "id": "zqlQpwH3UN0",
+   "title": "లేక్ వ్యూ",
+   "hook": "100వ అంతస్తు నుంచి జారితే…",
+   "series": null,
+   "part": null,
+   "views": 30,
+   "long": false,
+   "order": 50
+  },
+  {
+   "id": "7YNOSs9tZuk",
+   "title": "తిరిగొచ్చిన దీపం",
+   "hook": "కార్తీక మాసం రాత్రి",
+   "series": "td",
+   "part": 1,
+   "views": 100,
+   "long": false,
+   "order": 49
+  },
+  {
+   "id": "28BxeQ_2yJc",
+   "title": "అత్తారిల్లు",
+   "hook": "దెయ్యాలు కూడా ఆషాఢం పాటిస్తాయా?",
+   "series": "pc",
+   "part": 3,
+   "views": 1426,
+   "long": false,
+   "order": 48
+  },
+  {
+   "id": "-SiYZTTaAmU",
+   "title": "హాస్టల్ రూమ్",
+   "hook": "రూమ్‌మేట్ పక్కనే ఉంది… మరి బయట ఎవరు?",
+   "series": "ep",
+   "part": 4,
+   "views": 1004,
+   "long": false,
+   "order": 47
+  },
+  {
+   "id": "3HeEotKC1DI",
+   "title": "అప్పగింతలు",
+   "hook": "పెళ్ళి తర్వాత వచ్చింది ఎవరు?",
+   "series": "pc",
+   "part": 2,
+   "views": 166,
+   "long": false,
+   "order": 46
+  },
+  {
+   "id": "n2tAsZZ0S1I",
+   "title": "సెల్ఫీ",
+   "hook": "సెల్ఫీలో నా వెనక ఎవరు?",
+   "series": null,
+   "part": null,
+   "views": 75,
+   "long": false,
+   "order": 45
+  },
+  {
+   "id": "ehCQgWTSgR8",
+   "title": "అడవిలో పిలుపు",
+   "hook": "రెండుసార్లు పిలిచింది ఎవరు?",
+   "series": "ep",
+   "part": 3,
+   "views": 89,
+   "long": false,
+   "order": 44
+  },
+  {
+   "id": "wURirB1up4U",
+   "title": "పెళ్ళిచూపులు",
+   "hook": "పెళ్ళికొడుకు వాళ్ళు కాదు…",
+   "series": "pc",
+   "part": 1,
+   "views": 384,
+   "long": false,
+   "order": 43
+  },
+  {
+   "id": "tq3asRDQHJs",
+   "title": "మిర్రర్",
+   "hook": "అద్దంలో కనిపించిన ఆ ముఖం",
+   "series": null,
+   "part": null,
+   "views": 76,
+   "long": false,
+   "order": 42
+  },
+  {
+   "id": "XSLz5w8JbKc",
+   "title": "తలుపు తీసాడు",
+   "hook": "ఆ రాత్రి అతను మాయమయ్యాడు",
+   "series": "ep",
+   "part": 2,
+   "views": 2656,
+   "long": false,
+   "order": 41
+  },
+  {
+   "id": "eYxBEKzhLQo",
+   "title": "దిష్టి నిమ్మకాయ",
+   "hook": "కూడలిలో ఆ నిమ్మకాయ ముట్టుకుంది",
+   "series": null,
+   "part": null,
+   "views": 339,
+   "long": false,
+   "order": 40
+  },
+  {
+   "id": "jhw7GjGew6Y",
+   "title": "ఆటో",
+   "hook": "అర్ధరాత్రి మీటర్ వెనక్కి తిరిగింది",
+   "series": "sh",
+   "part": 4,
+   "views": 744,
+   "long": false,
+   "order": 39
+  },
+  {
+   "id": "Wq0ErLW2adI",
+   "title": "ఆ నీడ",
+   "hook": "అర్ధరాత్రి తలుపు తట్టారు",
+   "series": "ep",
+   "part": 1,
+   "views": 5986,
+   "long": false,
+   "order": 38
+  },
+  {
+   "id": "0TlyyLw_yNw",
+   "title": "కూర్చోకు",
+   "hook": "ఆ అడవిలో కూర్చుంటే… లేవలేవు",
+   "series": null,
+   "part": null,
+   "views": 61,
+   "long": false,
+   "order": 37
+  },
+  {
+   "id": "iQFdOCBlUDg",
+   "title": "చివరి కాల్",
+   "hook": "రాత్రి 12కి నా నంబర్ నుంచే కాల్",
+   "series": null,
+   "part": null,
+   "views": 71,
+   "long": false,
+   "order": 36
+  },
+  {
+   "id": "SGh-SOb8WUg",
+   "title": "అద్దం",
+   "hook": "అద్దం ఒక్క సెకను ముందు ఉంటే?",
+   "series": null,
+   "part": null,
+   "views": 44,
+   "long": false,
+   "order": 35
+  },
+  {
+   "id": "8RGwxoRGSzU",
+   "title": "చివరి అధ్యాయం",
+   "hook": "దిష్టి శాపం ముగింపు",
+   "series": "dp",
+   "part": 5,
+   "views": 89,
+   "long": false,
+   "order": 34
+  },
+  {
+   "id": "Nk7RL7Iy0c8",
+   "title": "Backrooms",
+   "hook": "వెలుతురు ఆగితే…",
+   "series": "sh",
+   "part": 3,
+   "views": 62,
+   "long": false,
+   "order": 33
+  },
+  {
+   "id": "3GYkXv4VKUk",
+   "title": "రాత్రి 3 తర్వాత",
+   "hook": "ఆమె ఫోన్ చేస్తే… ఎత్తకు",
+   "series": "si",
+   "part": 4,
+   "views": 40,
+   "long": false,
+   "order": 32
+  },
+  {
+   "id": "4EoFFG30y2E",
+   "title": "CCTV",
+   "hook": "ఆ శాపానికి ఒక రూపం వచ్చింది",
+   "series": "dp",
+   "part": 4,
+   "views": 49,
+   "long": false,
+   "order": 31
+  },
+  {
+   "id": "-54lv52rM6g",
+   "title": "7వ అంతస్తు",
+   "hook": "ఆ లిఫ్ట్ నుండి దారి లేదు",
+   "series": "sh",
+   "part": 2,
+   "views": 383,
+   "long": false,
+   "order": 30
+  },
+  {
+   "id": "iJSZ9PsciNY",
+   "title": "వేషగాడు",
+   "hook": "పండగ ముగిశాక అతన్ని అవమానిస్తే…",
+   "series": null,
+   "part": null,
+   "views": 31,
+   "long": false,
+   "order": 29
+  },
+  {
+   "id": "CkUCXj2wslg",
+   "title": "ఎవరిని తీసుకుంటుంది?",
+   "hook": "ఆ దిష్టి నిమ్మకాయ",
+   "series": "dp",
+   "part": 3,
+   "views": 3869,
+   "long": false,
+   "order": 28
+  },
+  {
+   "id": "nxMuUzddPBM",
+   "title": "సినిమా హాల్",
+   "hook": "బయటకు దారి లేదు",
+   "series": "sh",
+   "part": 1,
+   "views": 229,
+   "long": false,
+   "order": 27
+  },
+  {
+   "id": "_KzGv1sTqeE",
+   "title": "రెడ్ లైట్ · ON AIR",
+   "hook": "రాత్రి 2:22కి ఆ కుర్చీలో ఉండకు",
+   "series": null,
+   "part": null,
+   "views": 83,
+   "long": false,
+   "order": 26
+  },
+  {
+   "id": "MsF-6bTcpnk",
+   "title": "తొక్కి నవ్వాడు",
+   "hook": "దిష్టి నిమ్మకాయను తొక్కితే…",
+   "series": "dp",
+   "part": 2,
+   "views": 3028,
+   "long": false,
+   "order": 25
+  },
+  {
+   "id": "wMRh9q_NSGQ",
+   "title": "రక్త పిశాచి",
+   "hook": "అమావాస్య రాత్రి బయటకు వెళ్ళకు",
+   "series": null,
+   "part": null,
+   "views": 248,
+   "long": false,
+   "order": 24
+  },
+  {
+   "id": "T_CvrnD4_rc",
+   "title": "టికెట్ తీసుకోకు",
+   "hook": "ఆ బస్సు మళ్ళీ వచ్చింది",
+   "series": "kd",
+   "part": 2,
+   "views": 301,
+   "long": false,
+   "order": 23
+  },
+  {
+   "id": "395utw8Ts0M",
+   "title": "బొమ్మతో 34 సెకన్లు",
+   "hook": "34 Seconds With the Doll",
+   "series": null,
+   "part": null,
+   "views": 147,
+   "long": false,
+   "order": 22
+  },
+  {
+   "id": "GTxMFN5Zm5E",
+   "title": "13వ అంతస్తు",
+   "hook": "లిఫ్ట్ 13కి తీసుకెళ్ళింది",
+   "series": null,
+   "part": null,
+   "views": 133,
+   "long": false,
+   "order": 21
+  },
+  {
+   "id": "3N087Cciqu0",
+   "title": "ఆ ఇల్లు",
+   "hook": "అద్దె చాలా తక్కువ… ఎందుకు?",
+   "series": null,
+   "part": null,
+   "views": 87,
+   "long": false,
+   "order": 20
+  },
+  {
+   "id": "npttD47imCA",
+   "title": "దిష్టి నిమ్మకాయ",
+   "hook": "రాత్రి తొక్కితే ఏమవుతుంది?",
+   "series": "dp",
+   "part": 1,
+   "views": 464,
+   "long": false,
+   "order": 19
+  },
+  {
+   "id": "ZC4WoDyG_jk",
+   "title": "ఆఖరి రీల్",
+   "hook": "The Last Reel",
+   "series": null,
+   "part": null,
+   "views": 320,
+   "long": false,
+   "order": 18
+  },
+  {
+   "id": "IKzwqKqJ49I",
+   "title": "The Marked Name",
+   "hook": "గుర్తు పెట్టిన పేరు",
+   "series": "si",
+   "part": 3,
+   "views": 130,
+   "long": false,
+   "order": 17
+  },
+  {
+   "id": "CSElpVv3aq4",
+   "title": "ఆఖరి ఆట",
+   "hook": "The Last Show",
+   "series": null,
+   "part": null,
+   "views": 238,
+   "long": false,
+   "order": 16
+  },
+  {
+   "id": "VZTJisqVlvU",
+   "title": "నీడ",
+   "hook": "కళ్ళు తెరవకు",
+   "series": null,
+   "part": null,
+   "views": 1651,
+   "long": false,
+   "order": 15
+  },
+  {
+   "id": "wOgYeon00jQ",
+   "title": "గేట్‌మన్",
+   "hook": "The Gateman",
+   "series": null,
+   "part": null,
+   "views": 356,
+   "long": false,
+   "order": 14
+  },
+  {
+   "id": "rtvBkVlbMi4",
+   "title": "కొలిమి",
+   "hook": "The Burnt Man",
+   "series": null,
+   "part": null,
+   "views": 1683,
+   "long": false,
+   "order": 13
+  },
+  {
+   "id": "lrVAYbq5jzk",
+   "title": "The Name",
+   "hook": "ఆ పేరు",
+   "series": "si",
+   "part": 2,
+   "views": 411,
+   "long": false,
+   "order": 12
+  },
+  {
+   "id": "7NdxfdLQiRQ",
+   "title": "ఆఖరి జోలపాట",
+   "hook": "The Last Lullaby",
+   "series": null,
+   "part": null,
+   "views": 3653,
+   "long": false,
+   "order": 11
+  },
+  {
+   "id": "FW8kTYvnhiY",
+   "title": "The Last Bus",
+   "hook": "ఆఖరి బస్సు",
+   "series": "kd",
+   "part": 1,
+   "views": 3878,
+   "long": false,
+   "order": 10
+  },
+  {
+   "id": "cYuPpEcgDoE",
+   "title": "శిల",
+   "hook": "కదిలే విగ్రహం",
+   "series": null,
+   "part": null,
+   "views": 2079,
+   "long": false,
+   "order": 9
+  },
+  {
+   "id": "slzhX_tn4NA",
+   "title": "మశాని",
+   "hook": "ఆ మేకు తీస్తే… ఆమె వస్తుంది",
+   "series": null,
+   "part": null,
+   "views": 55,
+   "long": false,
+   "order": 8
+  },
+  {
+   "id": "WHPeZcflmpw",
+   "title": "వార్డ్ 7",
+   "hook": "రోగులు రాత్రి 3కే ఎందుకు చనిపోతారు?",
+   "series": "si",
+   "part": 1,
+   "views": 1067,
+   "long": false,
+   "order": 7
+  },
+  {
+   "id": "q5jGYLS_puU",
+   "title": "నీలమ్మ",
+   "hook": "బావిలో నుండి వినిపించే గొంతు",
+   "series": null,
+   "part": null,
+   "views": 205,
+   "long": false,
+   "order": 6
+  },
+  {
+   "id": "VMkRZPjTWos",
+   "title": "మునమ్మ",
+   "hook": "రాత్రి 3కి తలుపులో నిలబడే స్త్రీ",
+   "series": null,
+   "part": null,
+   "views": 655,
+   "long": false,
+   "order": 5
+  },
+  {
+   "id": "rSvQ3umE5xc",
+   "title": "గుడి",
+   "hook": "మీ భర్తే పిలిచినా బయటకు రాకండి",
+   "series": null,
+   "part": null,
+   "views": 108,
+   "long": false,
+   "order": 4
+  },
+  {
+   "id": "kihnaxivY58",
+   "title": "రాత్రి అద్దం",
+   "hook": "చివర్లో ఫోన్ చూడకండి",
+   "series": null,
+   "part": null,
+   "views": 224,
+   "long": false,
+   "order": 3
+  },
+  {
+   "id": "MXXuLTalNJg",
+   "title": "ఐదో ప్లేట్",
+   "hook": "ఖాళీ ఇంట్లో దీపాలు వెలుగుతాయి",
+   "series": null,
+   "part": null,
+   "views": 459,
+   "long": false,
+   "order": 2
+  },
+  {
+   "id": "9SKQMhABVRc",
+   "title": "బావిలో నుండి",
+   "hook": "మీ పేరు పిలిస్తే పలకకండి",
+   "series": null,
+   "part": null,
+   "views": 83,
+   "long": false,
+   "order": 1
+  }
+ ]
+}
