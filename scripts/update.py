@@ -1,11 +1,12 @@
 """Hourly robot: reads the channel's public YouTube feed and updates videos.json.
 - New public videos are added with their upload date; the newest becomes the featured story.
-- Videos marked "pending" (scheduled) appear only once they are public.
-- Runs every 15 minutes; view counts are refreshed once an hour for the latest 15 videos.
+- Videos marked "pending" (scheduled) are checked directly on YouTube and appear once public.
+- Runs every 15 minutes; once an hour it refreshes view counts and the "last checked" time.
 You can edit videos.json by hand: change "title", "hook", "series", "part", or add "poster".
 """
 import json, re, urllib.request, xml.etree.ElementTree as ET, datetime
-VIEWS_RUN = datetime.datetime.now(datetime.timezone.utc).minute < 15  # refresh view counts once an hour only
+NOW = datetime.datetime.now(datetime.timezone.utc)
+HOUR = NOW.strftime("%Y-%m-%dT%H")
 
 PATH = "videos.json"
 data = json.load(open(PATH, encoding="utf-8"))
@@ -54,6 +55,22 @@ def guess(title):
 
 by_id = {v["id"]: v for v in data["videos"]}
 changed = False
+# Hourly: refresh view counts and record that the robot is alive (shows on the page footer).
+VIEWS_RUN = data.get("checked", "")[:13] != HOUR
+if VIEWS_RUN:
+    data["checked"] = NOW.strftime("%Y-%m-%dT%H:%MZ"); changed = True
+
+def is_public(vid):
+    """YouTube's oEmbed answers 200 only for public (or unlisted) videos: no waiting for the feed."""
+    try:
+        urllib.request.urlopen("https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=" + vid, timeout=20)
+        return True
+    except Exception:
+        return False
+
+for v in data["videos"]:
+    if v.get("pending") and is_public(v["id"]):
+        v.pop("pending"); changed = True; print("now public", v["id"])
 for e in reversed(root.findall("a:entry", ns)):
     vid = e.find("yt:videoId", ns).text
     title = e.find("a:title", ns).text or ""

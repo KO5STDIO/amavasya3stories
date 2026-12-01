@@ -119,6 +119,7 @@ footer{display:flex;flex-direction:column;align-items:center;gap:12px;text-align
   <footer>
     <div class="moon" style="width:40px;height:40px" aria-hidden="true"></div>
     <div>అమావాస్య 3 · ప్రతి కథ ఒక చీకటి రాత్రి</div>
+    <div id="checked" class="sub"></div>
     <button class="btn copy" id="copy" type="button">ఈ పేజీ లింక్ కాపీ చేయండి</button>
   </footer>
 </div>
@@ -171,7 +172,8 @@ document.getElementById('copy').addEventListener('click',async e=>{
   catch{e.target.textContent=location.href.split('?')[0];}
 });
 fetch('videos.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
-  SERIES=d.series; V=d.videos.filter(v=>!v.pending).sort((a,b)=>(b.published||'').localeCompare(a.published||''));
+  SERIES=d.series; const now=new Date().toISOString();V=d.videos.filter(v=>!v.pending||(v.published&&v.published<=now)).sort((a,b)=>(b.published||'').localeCompare(a.published||''));
+  if(d.checked){const t=new Date(d.checked.replace('Z',':00Z'));if(!isNaN(t))document.getElementById('checked').textContent='YouTube నుంచి చివరిగా అప్‌డేట్: '+t.toLocaleString('te-IN',{dateStyle:'medium',timeStyle:'short'});}
   if(d.all_playlist) document.getElementById('allpl').href=d.all_playlist;
   feat(V);
   for(const [k,s] of Object.entries(SERIES)){
