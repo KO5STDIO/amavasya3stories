@@ -1,8 +1,10 @@
 name: Update stories from YouTube
 on:
   schedule:
-    - cron: "*/15 * * * *"   # every 15 minutes
-  workflow_dispatch:
+    - cron: "7,22,37,52 * * * *"   # every 15 min (off the busy :00 minute; GitHub still delays these)
+    - cron: "33 1 * * *"           # 7:03 IST, just after the 6:30 release slot
+  workflow_dispatch:      # "Run workflow" button, and the outside timer (cron-job.org) calls this
+  repository_dispatch:
 permissions:
   contents: write
 jobs:
