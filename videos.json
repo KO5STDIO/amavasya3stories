@@ -41,11 +41,10 @@
    "hook": "ఎవరో తెలియని ముసలావిడ పాప చెవిలో వేరే పేరు చెప్పింది…",
    "series": null,
    "part": null,
-   "views": 0,
+   "views": 3,
    "long": false,
    "poster": "posters/r7n9_hd5iCc.jpg",
-   "published": "2026-12-04T01:00:00Z",
-   "pending": true
+   "published": "2026-12-04T01:00:00Z"
   },
   {
    "id": "4J83i-NwQTo",
@@ -53,7 +52,7 @@
    "hook": "తాళం వేసిన ఇంటికి శుభలేఖ ఇచ్చాడు…",
    "series": null,
    "part": null,
-   "views": 285,
+   "views": 297,
    "long": false,
    "poster": "posters/4J83i-NwQTo.jpg",
    "published": "2026-12-01T01:00:27Z"
@@ -64,7 +63,7 @@
    "hook": "తాళి కట్టిన తర్వాత ఏం జరిగింది?",
    "series": "pc",
    "part": 5,
-   "views": 89,
+   "views": 91,
    "long": false,
    "poster": "posters/o9t_Bpn_tM4.jpg",
    "published": "2026-11-29T01:00:00Z"
@@ -75,7 +74,7 @@
    "hook": "రోజూ రాత్రి జడ పొడుగవుతోంది",
    "series": null,
    "part": null,
-   "views": 371,
+   "views": 383,
    "long": true,
    "published": "2026-11-27T01:00:00Z"
   },
@@ -95,7 +94,7 @@
    "hook": "వాళ్ళు మళ్ళీ వచ్చారు",
    "series": "pc",
    "part": 4,
-   "views": 821,
+   "views": 823,
    "long": false,
    "published": "2026-11-22T01:00:00Z"
   },
@@ -135,7 +134,7 @@
    "hook": "రూమ్‌మేట్ పక్కనే ఉంది… మరి బయట ఎవరు?",
    "series": "ep",
    "part": 4,
-   "views": 1009,
+   "views": 1010,
    "long": false,
    "published": "2026-11-13T01:30:00Z"
   },
@@ -156,7 +155,7 @@
    "hook": "పెళ్ళి తర్వాత వచ్చింది ఎవరు?",
    "series": "pc",
    "part": 2,
-   "views": 192,
+   "views": 196,
    "long": false,
    "published": "2026-11-08T01:30:00Z"
   },
@@ -166,7 +165,7 @@
    "hook": "సెల్ఫీలో నా వెనక ఎవరు?",
    "series": null,
    "part": null,
-   "views": 83,
+   "views": 84,
    "long": false,
    "published": "2026-11-06T01:00:00Z"
   },
@@ -634,5 +633,5 @@
   }
  ],
  "goatcounter": "",
- "checked": "2026-12-03T04:57Z"
+ "checked": "2026-12-04T03:03Z"
 }
