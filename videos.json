@@ -52,7 +52,7 @@
    "hook": "తాళం వేసిన ఇంటికి శుభలేఖ ఇచ్చాడు…",
    "series": null,
    "part": null,
-   "views": 500,
+   "views": 510,
    "long": false,
    "poster": "posters/4J83i-NwQTo.jpg",
    "published": "2026-12-01T01:00:27Z"
@@ -94,7 +94,7 @@
    "hook": "వాళ్ళు మళ్ళీ వచ్చారు",
    "series": "pc",
    "part": 4,
-   "views": 860,
+   "views": 863,
    "long": false,
    "published": "2026-11-22T01:00:00Z"
   },
@@ -633,5 +633,5 @@
   }
  ],
  "goatcounter": "",
- "checked": "2026-12-05T07:01Z"
+ "checked": "2026-12-05T08:01Z"
 }
