@@ -84,7 +84,7 @@
    "hook": "కార్తీక దీపం తిరిగొచ్చింది",
    "series": "td",
    "part": 2,
-   "views": 148,
+   "views": 149,
    "long": false,
    "published": "2026-11-24T01:00:00Z"
   },
@@ -94,7 +94,7 @@
    "hook": "వాళ్ళు మళ్ళీ వచ్చారు",
    "series": "pc",
    "part": 4,
-   "views": 859,
+   "views": 860,
    "long": false,
    "published": "2026-11-22T01:00:00Z"
   },
@@ -114,7 +114,7 @@
    "hook": "కార్తీక మాసం రాత్రి",
    "series": "td",
    "part": 1,
-   "views": 129,
+   "views": 130,
    "long": false,
    "published": "2026-11-17T01:00:00Z"
   },
@@ -124,7 +124,7 @@
    "hook": "దెయ్యాలు కూడా ఆషాఢం పాటిస్తాయా?",
    "series": "pc",
    "part": 3,
-   "views": 1465,
+   "views": 1468,
    "long": false,
    "published": "2026-11-15T12:00:00Z"
   },
@@ -165,7 +165,7 @@
    "hook": "సెల్ఫీలో నా వెనక ఎవరు?",
    "series": null,
    "part": null,
-   "views": 95,
+   "views": 96,
    "long": false,
    "published": "2026-11-06T01:00:00Z"
   },
@@ -633,5 +633,5 @@
   }
  ],
  "goatcounter": "",
- "checked": "2026-12-05T03:01Z"
+ "checked": "2026-12-05T04:01Z"
 }
