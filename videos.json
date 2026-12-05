@@ -95,7 +95,7 @@
    "hook": "కార్తీక దీపం తిరిగొచ్చింది",
    "series": "td",
    "part": 2,
-   "views": 151,
+   "views": 150,
    "long": false,
    "published": "2026-11-24T01:00:00Z"
   },
@@ -105,7 +105,7 @@
    "hook": "వాళ్ళు మళ్ళీ వచ్చారు",
    "series": "pc",
    "part": 4,
-   "views": 864,
+   "views": 866,
    "long": false,
    "published": "2026-11-22T01:00:00Z"
   },
@@ -644,5 +644,5 @@
   }
  ],
  "goatcounter": "",
- "checked": "2026-12-05T17:01Z"
+ "checked": "2026-12-05T18:01Z"
 }
