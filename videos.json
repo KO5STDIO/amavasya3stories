@@ -106,7 +106,7 @@
    "hook": "కార్తీక దీపం తిరిగొచ్చింది",
    "series": "td",
    "part": 2,
-   "views": 165,
+   "views": 168,
    "long": false,
    "published": "2026-11-24T01:00:00Z"
   },
@@ -146,7 +146,7 @@
    "hook": "దెయ్యాలు కూడా ఆషాఢం పాటిస్తాయా?",
    "series": "pc",
    "part": 3,
-   "views": 1483,
+   "views": 1485,
    "long": false,
    "published": "2026-11-15T12:00:00Z"
   },
@@ -187,7 +187,7 @@
    "hook": "సెల్ఫీలో నా వెనక ఎవరు?",
    "series": null,
    "part": null,
-   "views": 104,
+   "views": 105,
    "long": false,
    "published": "2026-11-06T01:00:00Z"
   },
@@ -655,5 +655,5 @@
   }
  ],
  "goatcounter": "",
- "checked": "2026-12-08T22:01Z"
+ "checked": "2026-12-08T23:01Z"
 }
